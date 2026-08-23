@@ -13,3 +13,8 @@ div.menu>nav>ul{
     height: 80px;
     list-style: none;
 }
+div.menu>nav>ul>li>a{
+    font-size: 22px;
+    color: rgb(1, 23, 2);
+    text-decoration: none;
+}
