@@ -3,3 +3,8 @@
     padding: 0;
     box-sizing: border-box;
 }
+div.menu{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
